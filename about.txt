@@ -1,1 +1,15 @@
 _ ` Welcome to, about Twitch FM Rust CLI •
+
+Welcome to Twitch-FM Rust CLI
+
+What it is:
+A lightweight Rust and WebAssembly CLI for tuning Twitch streams as
+speaker-first audio channels on Termux (with optional wake-lock support).
+
+Stack:
+- Rust CLI host (streamlink + mpv audio playback)
+- WASM preset/channel module
+- Local JSON channel config (stations.json)
+
+Repo:
+github.com/C500Students/Twitch-FM-Rust-CLI
